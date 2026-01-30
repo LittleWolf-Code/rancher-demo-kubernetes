@@ -50,7 +50,8 @@ securityContext: {}
 
 # This is for setting up a service more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/
 service:
-  type: ClusterIP
+  # type: ClusterIP
+  type: NodePort
   port: 8080
 
 
